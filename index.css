@@ -1,0 +1,32 @@
+*{
+   margin:0;
+   padding:0;
+   box-sizing: border-box;
+}
+html,body{
+   height:100%;
+   width:100%;
+}
+
+.d1{
+   height:100%;
+   width:100%;
+   background-color: black;
+   display: flex;
+   flex-direction: column;
+   justify-content: flex-start;
+   align-items: center; 
+   padding: 10px;
+   color:white;
+}
+h3{
+   color: red;
+}
+.btn-box{
+   width: 25%;;
+   padding: 15px;
+   border-radius: 10px;
+   background-color: whitesmoke;
+   margin-top:15px;
+   text-align: center;
+}
